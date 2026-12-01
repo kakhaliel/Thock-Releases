@@ -1,5 +1,9 @@
 # What's new in Thock
 
+## v1.2.1 — 2026-12-01
+
+- Fixed: Thock could keep saying it was up to date after a new version came out. Update checks now always ask GitHub directly. If your Thock says it's up to date, download this version once by hand; later versions will arrive on their own.
+
 ## v1.2.0 — 2026-11-25
 
 - New: Thock updates itself. When a new version is out, a small window shows what's new; click Install and Restart and Thock is up to date a few seconds later.
